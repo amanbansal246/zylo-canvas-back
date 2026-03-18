@@ -1,0 +1,28 @@
+{
+  "name": "zylo-canvas-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zylo Canvas — Payload CMS API microservice. Serves the REST API consumed by the Angular frontend.",
+  "scripts": {
+    "dev":            "next dev -p 3100",
+    "build":          "next build",
+    "start":          "next start -p 3100",
+    "generate:types": "payload generate:types"
+  },
+  "dependencies": {
+    "next":                        "14.2.0",
+    "react":                       "18.3.0",
+    "react-dom":                   "18.3.0",
+
+    "payload":                     "2.20.0",
+    "@payloadcms/next-payload":    "0.1.11",
+    "@payloadcms/bundler-webpack": "1.0.7",
+    "@payloadcms/db-mongodb":      "1.7.5",
+    "@payloadcms/richtext-lexical": "0.11.4"
+  },
+  "devDependencies": {
+    "@types/node":  "^20.0.0",
+    "@types/react": "^18.0.0",
+    "typescript":   "^5.4.0"
+  }
+}
